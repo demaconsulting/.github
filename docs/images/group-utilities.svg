@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
-  <!-- The Utilities group card: the family name and purpose, its two project cards in one centered row
-       (embedded from docs/images/projects/, not copied), and a legend for the kind dots. The definitions and the
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="846" viewBox="0 0 1600 846">
+  <!-- The Utilities group card: the family name and purpose, its seven project cards in two rows (three and four,
+       embedded from docs/images/projects/, not copied), and a legend for the kind dots. The definitions and the
        background follow the shared DEMA Consulting hero (docs/images/hero.svg). This file is
        docs/images/group-utilities.svg, beside its rendered .png.
-       Layout: cards of 240x270 with a 16px gutter, one row at y = 206 centered. -->
+       Layout: cards of 240x270 with 16px gutters, rows at y = 206 and 492, each row centered. -->
   <defs>
     <style>
       .word { font: bold 92px sans-serif; fill: #ffffff; }
@@ -40,31 +40,37 @@
   </defs>
 
   <!-- Background: deep gradient, soft glows, and a dot grid -->
-  <rect width="1600" height="560" fill="url(#bg)"/>
+  <rect width="1600" height="846" fill="url(#bg)"/>
   <ellipse cx="250" cy="120" rx="420" ry="260" fill="url(#glowViolet)"/>
-  <ellipse cx="1000" cy="340" rx="560" ry="240" fill="url(#glowCyan)"/>
-  <ellipse cx="1480" cy="540" rx="380" ry="240" fill="url(#glowPink)"/>
-  <rect width="1600" height="560" fill="url(#dots)"/>
+  <ellipse cx="1000" cy="423" rx="620" ry="305" fill="url(#glowCyan)"/>
+  <ellipse cx="1480" cy="820" rx="380" ry="240" fill="url(#glowPink)"/>
+  <rect width="1600" height="846" fill="url(#dots)"/>
 
   <!-- Family name and purpose -->
   <text class="word brandText" x="48" y="108" style="font-size: 80px">Utilities</text>
   <rect x="54" y="132" width="132" height="6" rx="3" fill="url(#brand)"/>
-  <text class="body" x="54" y="180">Small tools that keep NuGet packages cached and installed.</text>
+  <text class="body" x="54" y="180">Build utilities, and native tools packaged as .NET tools.</text>
 
-  <!-- The two project cards -->
-  <image href="projects/nugetcachetool.svg" x="552" y="206" width="240" height="270"/>
-  <image href="projects/nugetinstaller.svg" x="808" y="206" width="240" height="270"/>
+  <!-- Row one -->
+  <image href="projects/nugetcachetool.svg" x="424" y="206" width="240" height="270"/>
+  <image href="projects/nugetinstaller.svg" x="680" y="206" width="240" height="270"/>
+  <image href="projects/dotnettoolwrapper.svg" x="936" y="206" width="240" height="270"/>
+  <!-- Row two -->
+  <image href="projects/pandoctool.svg" x="296" y="492" width="240" height="270"/>
+  <image href="projects/weasyprinttool.svg" x="552" y="492" width="240" height="270"/>
+  <image href="projects/doxygentool.svg" x="808" y="492" width="240" height="270"/>
+  <image href="projects/vswheretool.svg" x="1064" y="492" width="240" height="270"/>
 
   <!-- Legend for the kind dots -->
   <g>
-    <text class="mini" x="48" y="526" fill="#94a3b8">Kind:</text>
-    <circle cx="150" cy="518" r="8" fill="#5eead4"/>
-    <text class="mini" x="166" y="526" fill="#94a3b8">library</text>
-    <circle cx="278" cy="518" r="8" fill="#60a5fa"/>
-    <text class="mini" x="294" y="526" fill="#94a3b8">tool</text>
-    <circle cx="378" cy="518" r="8" fill="#f472b6"/>
-    <text class="mini" x="394" y="526" fill="#94a3b8">app</text>
-    <circle cx="470" cy="518" r="8" fill="#a78bfa"/>
-    <text class="mini" x="486" y="526" fill="#94a3b8">definitions</text>
+    <text class="mini" x="48" y="812" fill="#94a3b8">Kind:</text>
+    <circle cx="150" cy="804" r="8" fill="#5eead4"/>
+    <text class="mini" x="166" y="812" fill="#94a3b8">library</text>
+    <circle cx="278" cy="804" r="8" fill="#60a5fa"/>
+    <text class="mini" x="294" y="812" fill="#94a3b8">tool</text>
+    <circle cx="378" cy="804" r="8" fill="#f472b6"/>
+    <text class="mini" x="394" y="812" fill="#94a3b8">app</text>
+    <circle cx="470" cy="804" r="8" fill="#a78bfa"/>
+    <text class="mini" x="486" y="812" fill="#94a3b8">definitions</text>
   </g>
 </svg>

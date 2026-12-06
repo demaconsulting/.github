@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="846" viewBox="0 0 1600 846">
-  <!-- The AI group card: the family name and purpose, its seven project cards in two rows (four and three,
+  <!-- The AI group card: the family name and purpose, its eight project cards in two rows (four and four,
        embedded from docs/images/projects/, not copied), and a legend for the kind dots. The definitions and the
        background follow the shared DEMA Consulting hero (docs/images/hero.svg). This file is
        docs/images/group-ai.svg, beside its rendered .png.
@@ -53,13 +53,14 @@
 
   <!-- Row one -->
   <image href="projects/agentkit.svg" x="296" y="206" width="240" height="270"/>
-  <image href="projects/agentcontrol.svg" x="552" y="206" width="240" height="270"/>
-  <image href="projects/agents.svg" x="808" y="206" width="240" height="270"/>
-  <image href="projects/canvaspilot.svg" x="1064" y="206" width="240" height="270"/>
+  <image href="projects/agentvision.svg" x="552" y="206" width="240" height="270"/>
+  <image href="projects/agentcontrol.svg" x="808" y="206" width="240" height="270"/>
+  <image href="projects/agents.svg" x="1064" y="206" width="240" height="270"/>
   <!-- Row two -->
-  <image href="projects/docdown.svg" x="424" y="492" width="240" height="270"/>
-  <image href="projects/speech.svg" x="680" y="492" width="240" height="270"/>
-  <image href="projects/partofspeech.svg" x="936" y="492" width="240" height="270"/>
+  <image href="projects/canvaspilot.svg" x="296" y="492" width="240" height="270"/>
+  <image href="projects/docdown.svg" x="552" y="492" width="240" height="270"/>
+  <image href="projects/speech.svg" x="808" y="492" width="240" height="270"/>
+  <image href="projects/partofspeech.svg" x="1064" y="492" width="240" height="270"/>
 
   <!-- Legend for the kind dots -->
   <g>
