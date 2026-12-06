@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="846" viewBox="0 0 1600 846">
-  <!-- The Libraries group card: the family name and purpose, its 11 project cards in two rows (six and five,
-       embedded from docs/images/projects/, not copied), and a legend for the kind dots. The definitions and the
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1132" viewBox="0 0 1600 1132">
+  <!-- The Libraries group card: the family name and purpose, its 13 project cards in three rows (five, four, and
+       four, embedded from docs/images/projects/, not copied), and a legend for the kind dots. The definitions and the
        background follow the shared DEMA Consulting hero (docs/images/hero.svg). This file is
        docs/images/group-libraries.svg, beside its rendered .png.
-       Layout: cards of 240x270 with 16px gutters, rows at y = 206 and 492, each row centered. -->
+       Layout: cards of 240x270 with 16px gutters, rows at y = 206, 492, and 778, each row centered. -->
   <defs>
     <style>
       .word { font: bold 92px sans-serif; fill: #ffffff; }
@@ -40,11 +40,11 @@
   </defs>
 
   <!-- Background: deep gradient, soft glows, and a dot grid -->
-  <rect width="1600" height="846" fill="url(#bg)"/>
+  <rect width="1600" height="1132" fill="url(#bg)"/>
   <ellipse cx="250" cy="120" rx="420" ry="260" fill="url(#glowViolet)"/>
-  <ellipse cx="1000" cy="430" rx="620" ry="300" fill="url(#glowCyan)"/>
-  <ellipse cx="1480" cy="820" rx="380" ry="240" fill="url(#glowPink)"/>
-  <rect width="1600" height="846" fill="url(#dots)"/>
+  <ellipse cx="1000" cy="566" rx="620" ry="408" fill="url(#glowCyan)"/>
+  <ellipse cx="1480" cy="1106" rx="380" ry="240" fill="url(#glowPink)"/>
+  <rect width="1600" height="1132" fill="url(#dots)"/>
 
   <!-- Family name and purpose -->
   <text class="word brandText" x="48" y="108" style="font-size: 80px">Libraries</text>
@@ -52,29 +52,32 @@
   <text class="body" x="54" y="180">NuGet libraries to build into your own tools and applications.</text>
 
   <!-- Row one -->
-  <image href="projects/testresults.svg" x="40" y="206" width="240" height="270"/>
-  <image href="projects/spdxmodel.svg" x="296" y="206" width="240" height="270"/>
-  <image href="projects/canvasnet.svg" x="552" y="206" width="240" height="270"/>
-  <image href="projects/rendering.svg" x="808" y="206" width="240" height="270"/>
-  <image href="projects/plexus.svg" x="1064" y="206" width="240" height="270"/>
-  <image href="projects/docdown.svg" x="1320" y="206" width="240" height="270"/>
+  <image href="projects/testresults.svg" x="168" y="206" width="240" height="270"/>
+  <image href="projects/spdxmodel.svg" x="424" y="206" width="240" height="270"/>
+  <image href="projects/nugetcaching.svg" x="680" y="206" width="240" height="270"/>
+  <image href="projects/filescope.svg" x="936" y="206" width="240" height="270"/>
+  <image href="projects/helpcards.svg" x="1192" y="206" width="240" height="270"/>
   <!-- Row two -->
-  <image href="projects/sysml2tools.svg" x="168" y="492" width="240" height="270"/>
-  <image href="projects/agentkit.svg" x="424" y="492" width="240" height="270"/>
-  <image href="projects/speech.svg" x="680" y="492" width="240" height="270"/>
-  <image href="projects/partofspeech.svg" x="936" y="492" width="240" height="270"/>
-  <image href="projects/nugetcaching.svg" x="1192" y="492" width="240" height="270"/>
+  <image href="projects/canvasnet.svg" x="296" y="492" width="240" height="270"/>
+  <image href="projects/rendering.svg" x="552" y="492" width="240" height="270"/>
+  <image href="projects/plexus.svg" x="808" y="492" width="240" height="270"/>
+  <image href="projects/sysml2tools.svg" x="1064" y="492" width="240" height="270"/>
+  <!-- Row three -->
+  <image href="projects/docdown.svg" x="296" y="778" width="240" height="270"/>
+  <image href="projects/agentkit.svg" x="552" y="778" width="240" height="270"/>
+  <image href="projects/speech.svg" x="808" y="778" width="240" height="270"/>
+  <image href="projects/partofspeech.svg" x="1064" y="778" width="240" height="270"/>
 
   <!-- Legend for the kind dots -->
   <g>
-    <text class="mini" x="48" y="812" fill="#94a3b8">Kind:</text>
-    <circle cx="150" cy="804" r="8" fill="#5eead4"/>
-    <text class="mini" x="166" y="812" fill="#94a3b8">library</text>
-    <circle cx="278" cy="804" r="8" fill="#60a5fa"/>
-    <text class="mini" x="294" y="812" fill="#94a3b8">tool</text>
-    <circle cx="378" cy="804" r="8" fill="#f472b6"/>
-    <text class="mini" x="394" y="812" fill="#94a3b8">app</text>
-    <circle cx="470" cy="804" r="8" fill="#a78bfa"/>
-    <text class="mini" x="486" y="812" fill="#94a3b8">definitions</text>
+    <text class="mini" x="48" y="1098" fill="#94a3b8">Kind:</text>
+    <circle cx="150" cy="1090" r="8" fill="#5eead4"/>
+    <text class="mini" x="166" y="1098" fill="#94a3b8">library</text>
+    <circle cx="278" cy="1090" r="8" fill="#60a5fa"/>
+    <text class="mini" x="294" y="1098" fill="#94a3b8">tool</text>
+    <circle cx="378" cy="1090" r="8" fill="#f472b6"/>
+    <text class="mini" x="394" y="1098" fill="#94a3b8">app</text>
+    <circle cx="470" cy="1090" r="8" fill="#a78bfa"/>
+    <text class="mini" x="486" y="1098" fill="#94a3b8">definitions</text>
   </g>
 </svg>

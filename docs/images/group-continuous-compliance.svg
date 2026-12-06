@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1662" viewBox="0 0 1600 1662">
-  <!-- The Continuous Compliance group card: the family name and purpose, its 15 project cards in three rows of five
-       (embedded from docs/images/projects/, not copied), the pipeline that shows how they work together, and a
-       legend for the kind dots. The definitions and the background follow the shared DEMA Consulting hero
-       (docs/images/hero.svg). This file is docs/images/group-continuous-compliance.svg, beside its rendered .png.
+  <!-- The Continuous Compliance group card: the family name and purpose, its 17 project cards in three rows (six,
+       six, and five, embedded from docs/images/projects/, not copied), the pipeline that shows how they work
+       together, and a legend for the kind dots (with the workflows kind of SpdxWorkflows). The definitions and the
+       background follow the shared DEMA Consulting hero (docs/images/hero.svg). This file is
+       docs/images/group-continuous-compliance.svg, beside its rendered .png.
        Layout: cards of 240x270 with 16px gutters, rows at y = 206, 492, and 778, each row centered. The pipeline
        (six stages with their tools, and the two rules that cover every stage) is drawn at 1.2x from y = 1160. -->
   <defs>
@@ -87,23 +88,25 @@
   <text class="body" x="54" y="180">Turn every CI run into evidence: lint, test, analyze, trace, review, and release.</text>
 
   <!-- Row one -->
-  <image href="projects/reqstream.svg" x="168" y="206" width="240" height="270"/>
-  <image href="projects/reviewmark.svg" x="424" y="206" width="240" height="270"/>
-  <image href="projects/reviewcenter.svg" x="680" y="206" width="240" height="270"/>
-  <image href="projects/buildmark.svg" x="936" y="206" width="240" height="270"/>
-  <image href="projects/versionmark.svg" x="1192" y="206" width="240" height="270"/>
+  <image href="projects/reqstream.svg" x="40" y="206" width="240" height="270"/>
+  <image href="projects/reviewmark.svg" x="296" y="206" width="240" height="270"/>
+  <image href="projects/reviewcenter.svg" x="552" y="206" width="240" height="270"/>
+  <image href="projects/buildmark.svg" x="808" y="206" width="240" height="270"/>
+  <image href="projects/versionmark.svg" x="1064" y="206" width="240" height="270"/>
+  <image href="projects/spdxtool.svg" x="1320" y="206" width="240" height="270"/>
   <!-- Row two -->
-  <image href="projects/sarifmark.svg" x="168" y="492" width="240" height="270"/>
-  <image href="projects/sonarmark.svg" x="424" y="492" width="240" height="270"/>
-  <image href="projects/apimark.svg" x="680" y="492" width="240" height="270"/>
-  <image href="projects/fileassert.svg" x="936" y="492" width="240" height="270"/>
-  <image href="projects/vhdltest.svg" x="1192" y="492" width="240" height="270"/>
+  <image href="projects/sarifmark.svg" x="40" y="492" width="240" height="270"/>
+  <image href="projects/sonarmark.svg" x="296" y="492" width="240" height="270"/>
+  <image href="projects/apimark.svg" x="552" y="492" width="240" height="270"/>
+  <image href="projects/fileassert.svg" x="808" y="492" width="240" height="270"/>
+  <image href="projects/vhdltest.svg" x="1064" y="492" width="240" height="270"/>
+  <image href="projects/spdxworkflows.svg" x="1320" y="492" width="240" height="270"/>
   <!-- Row three -->
   <image href="projects/sysml2tools.svg" x="168" y="778" width="240" height="270"/>
   <image href="projects/lintmark.svg" x="424" y="778" width="240" height="270"/>
   <image href="projects/textlint.svg" x="680" y="778" width="240" height="270"/>
-  <image href="projects/ste100mark.svg" x="936" y="778" width="240" height="270"/>
-  <image href="projects/spdxtool.svg" x="1192" y="778" width="240" height="270"/>
+  <image href="projects/yamllint.svg" x="936" y="778" width="240" height="270"/>
+  <image href="projects/ste100mark.svg" x="1192" y="778" width="240" height="270"/>
 
   <!-- Divider and the title of the pipeline -->
   <line x1="48" y1="1092" x2="1552" y2="1092" stroke="#ffffff" stroke-opacity="0.15" stroke-width="2"/>
@@ -141,7 +144,8 @@
     <line x1="596" y1="186" x2="719" y2="186" stroke="#ffffff" stroke-opacity="0.15"/>
     <text class="tool" x="657.5" y="218">LintMark</text>
     <text class="tool" x="657.5" y="248">TextLint</text>
-    <text class="tool" x="657.5" y="278">Ste100Mark</text>
+    <text class="tool" x="657.5" y="278">YamlLint</text>
+    <text class="tool" x="657.5" y="308">Ste100Mark</text>
 
     <rect class="card" x="745" y="104" width="155" height="218" rx="14"/>
     <rect x="766.5" y="104" width="112" height="3" rx="1.5" fill="#22d3ee"/>
@@ -196,5 +200,7 @@
     <text class="mini" x="394" y="1628" fill="#94a3b8">app</text>
     <circle cx="470" cy="1620" r="8" fill="#a78bfa"/>
     <text class="mini" x="486" y="1628" fill="#94a3b8">definitions</text>
+    <circle cx="642" cy="1620" r="8" fill="#fbbf24"/>
+    <text class="mini" x="658" y="1628" fill="#94a3b8">workflows</text>
   </g>
 </svg>
