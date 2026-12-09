@@ -165,3 +165,7 @@ Open an issue in the relevant repository. Please report security vulnerabilities
 **Security** tab.
 
 Browse the [full list of repositories](https://github.com/orgs/demaconsulting/repositories) for more.
+
+---
+
+DEMA Consulting is a trade name (DBA) of Malcolm Nixon, New Hampshire, USA.
