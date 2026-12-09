@@ -38,5 +38,5 @@ latest release. See [SUPPORT.md](SUPPORT.md) for the full support policy.
 
 ## Supply Chain
 
-Packages are published to [nuget.org](https://www.nuget.org). Each package embeds an SPDX software bill of materials
-(SBOM) at `_manifest/spdx_2.2/manifest.spdx.json`.
+Packages are published to [nuget.org](https://www.nuget.org). Packages built from this organization's source
+code embed an SPDX software bill of materials (SBOM) at `_manifest/spdx_2.2/manifest.spdx.json`.
