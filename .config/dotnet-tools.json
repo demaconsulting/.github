@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "demaconsulting.canvasnet.tool": {
-      "version": "0.2.2",
+      "version": "0.3.0",
       "commands": [
         "canvasnet"
       ],
